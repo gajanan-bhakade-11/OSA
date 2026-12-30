@@ -63,10 +63,13 @@ export function CoursesSection({ onSelectCourseForEnquiry }: CoursesSectionProps
   const handleEnquireFromModal = (courseId: CourseItem["id"]) => {
     setActiveCourse(null);
     onSelectCourseForEnquiry(courseId);
-    const el = document.getElementById("enquiry");
-    if (el) {
-      el.scrollIntoView({ behavior: "smooth" });
-    }
+    window.setTimeout(() => {
+      const el = document.getElementById("enquiry");
+      if (el) {
+        const y = Math.max(0, el.getBoundingClientRect().top + window.scrollY - 80);
+        window.scrollTo({ top: y, behavior: "smooth" });
+      }
+    }, 120);
   };
 
   return (

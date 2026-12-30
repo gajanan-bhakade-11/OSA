@@ -16,7 +16,7 @@ export function HeroSection() {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex items-center overflow-hidden bg-gradient-to-b from-[#101114] via-[#101114] to-[#161719] pt-28 pb-16 sm:pt-32 sm:pb-24"
+      className="relative min-h-[100dvh] flex items-center overflow-hidden bg-gradient-to-b from-[#101114] via-[#101114] to-[#161719] pt-24 pb-14 sm:pt-32 sm:pb-24"
     >
       {/* Minimal scientific dots & subtle molecular geometry */}
       <ScientificBackdrop variant="default" />
@@ -49,7 +49,7 @@ export function HeroSection() {
               initial={{ opacity: 0, y: 22 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.08 }}
-              className="font-display text-4xl sm:text-5xl lg:text-[3.75rem] xl:text-[4.15rem] font-bold tracking-tight leading-[1.06] text-white"
+              className="font-display text-[1.9rem] min-[390px]:text-[2.2rem] sm:text-5xl lg:text-[3.75rem] xl:text-[4.15rem] font-bold tracking-tight leading-[1.08] text-white"
             >
               YOUR AMBITION.
               <br />
@@ -184,7 +184,7 @@ export function HeroSection() {
               <motion.div
                 animate={{ y: [0, -6, 0] }}
                 transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-                className="mt-4 sm:mt-0 sm:absolute sm:top-10 sm:-right-4 z-20 rounded-2xl bg-[#292929]/95 backdrop-blur-xl border border-[#FF7043]/35 px-4 py-3.5 shadow-[0_18px_45px_rgba(0,0,0,0.6)] max-w-[230px]"
+                className="mt-4 sm:mt-0 sm:absolute sm:top-10 sm:-right-4 z-20 rounded-2xl bg-[#292929]/95 backdrop-blur-xl border border-[#FF7043]/35 px-4 py-3.5 shadow-[0_18px_45px_rgba(0,0,0,0.6)] w-full sm:max-w-[230px]"
               >
                 <div className="flex items-center gap-2.5">
                   <span className="h-2.5 w-2.5 rounded-full bg-[#FF7043]" />
@@ -200,7 +200,7 @@ export function HeroSection() {
                 initial={{ opacity: 0, y: 16 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.42 }}
-                className="mt-4 sm:mt-0 sm:absolute sm:-bottom-8 sm:right-2 z-20 rounded-2xl bg-[#222222]/95 backdrop-blur-xl border border-[#303136] px-4 py-3 shadow-[0_18px_40px_rgba(0,0,0,0.55)] flex items-center gap-3"
+                className="mt-4 sm:mt-0 sm:absolute sm:-bottom-8 sm:right-2 z-20 rounded-2xl bg-[#222222]/95 backdrop-blur-xl border border-[#303136] px-4 py-3 shadow-[0_18px_40px_rgba(0,0,0,0.55)] flex items-center gap-3 w-full sm:w-auto"
               >
                 <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#292929] border border-[#303136]">
                   <Compass className="h-4 w-4 text-[#FF7043]" />

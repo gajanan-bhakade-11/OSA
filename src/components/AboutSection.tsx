@@ -43,7 +43,7 @@ export function AboutSection() {
             {/* Small floating experience card */}
             <motion.div
               whileHover={{ y: -4 }}
-              className="mt-4 sm:mt-0 sm:absolute sm:-bottom-6 sm:-right-6 rounded-2xl bg-[#292929]/95 backdrop-blur-xl border border-[#303136] p-5 shadow-[0_20px_50px_rgba(0,0,0,0.65)] max-w-[270px]"
+              className="mt-4 sm:mt-0 sm:absolute sm:-bottom-6 sm:-right-6 rounded-2xl bg-[#292929]/95 backdrop-blur-xl border border-[#303136] p-5 shadow-[0_20px_50px_rgba(0,0,0,0.65)] w-full sm:max-w-[270px]"
             >
               <p className="text-[11px] uppercase tracking-[0.16em] text-[#FF7043] font-semibold">
                 Proven Academic Legacy

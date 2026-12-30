@@ -85,12 +85,12 @@ export function Navbar() {
           : "bg-transparent py-4 sm:py-5"
       }`}
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-2 sm:gap-4">
         <a
           href="#home"
           onClick={(e) => handleNavClick(e, "#home")}
           aria-label="Octopus Science Academy Home"
-          className="focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF7043] rounded-xl"
+          className="min-w-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF7043] rounded-xl"
         >
           <OctopusScienceLogo />
         </a>
@@ -148,7 +148,7 @@ export function Navbar() {
         </div>
 
         {/* Mobile Controls */}
-        <div className="flex lg:hidden items-center gap-2.5">
+        <div className="flex lg:hidden items-center gap-2 shrink-0">
           <a
             href={getWhatsAppUrl()}
             target="_blank"

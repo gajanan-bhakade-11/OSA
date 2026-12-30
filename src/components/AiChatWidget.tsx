@@ -139,7 +139,7 @@ export function AiChatWidget() {
   };
 
   return (
-    <div className="fixed bottom-5 right-5 z-50 flex flex-col items-end gap-3">
+    <div className="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-50 flex flex-col items-end gap-3 max-w-[calc(100vw-2rem)]">
       <AnimatePresence>
         {isOpen && (
           <motion.section
@@ -148,7 +148,7 @@ export function AiChatWidget() {
             exit={{ opacity: 0, y: 18, scale: 0.95 }}
             transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
             aria-label="Octopus Science Academy AI Chat Assistant"
-            className="w-[calc(100vw-2.5rem)] sm:w-[390px] max-h-[78vh] rounded-3xl bg-[#161719] border border-[#303136] shadow-[0_24px_70px_rgba(0,0,0,0.75)] flex flex-col overflow-hidden"
+            className="w-[calc(100vw-2rem)] sm:w-[390px] max-h-[75dvh] rounded-3xl bg-[#161719] border border-[#303136] shadow-[0_24px_70px_rgba(0,0,0,0.75)] flex flex-col overflow-hidden"
           >
             {/* Chat Header */}
             <div className="flex items-center justify-between gap-3 bg-[#222222] border-b border-[#303136] px-4 py-3.5">
@@ -295,9 +295,9 @@ export function AiChatWidget() {
         onClick={() => setIsOpen((prev) => !prev)}
         aria-label={isOpen ? "Close AI chat assistant" : "Open AI chat assistant"}
         aria-expanded={isOpen}
-        className="group inline-flex items-center gap-2.5 rounded-full bg-[#222222] hover:bg-[#292929] border border-[#303136] hover:border-[#FF7043] pl-4 pr-5 py-3.5 text-sm font-semibold text-white shadow-[0_14px_40px_rgba(0,0,0,0.65)] transition-colors"
+        className="group inline-flex items-center gap-2.5 rounded-full bg-[#222222] hover:bg-[#292929] border border-[#303136] hover:border-[#FF7043] p-2 sm:pl-3.5 sm:pr-5 sm:py-3 text-sm font-semibold text-white shadow-[0_14px_40px_rgba(0,0,0,0.65)] transition-colors touch-manipulation"
       >
-        <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#FF7043] group-hover:bg-[#FF5722] text-white transition-colors">
+        <span className="flex h-9 w-9 sm:h-8 sm:w-8 items-center justify-center rounded-full bg-[#FF7043] group-hover:bg-[#FF5722] text-white transition-colors">
           {isOpen ? <X className="h-4 w-4" /> : <MessageSquareText className="h-4 w-4" />}
         </span>
         <span className="hidden sm:inline">{isOpen ? "Close Chat" : "Ask AI Assistant"}</span>

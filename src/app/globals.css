@@ -31,6 +31,8 @@ html {
   scroll-behavior: smooth;
   background-color: #101114;
   color: #ffffff;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
@@ -38,6 +40,7 @@ body {
   color: #ffffff;
   font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
   overflow-x: clip;
+  max-width: 100%;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
