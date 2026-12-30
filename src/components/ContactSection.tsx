@@ -1,7 +1,17 @@
 "use client";
 
 import React from "react";
-import { MapPin, Phone, Mail, Clock, MessageCircle, ExternalLink } from "lucide-react";
+import {
+  MapPin,
+  Phone,
+  Mail,
+  Clock,
+  MessageCircle,
+  ExternalLink,
+  Instagram,
+  Youtube,
+  Facebook,
+} from "lucide-react";
 import { siteConfig, getWhatsAppUrl } from "@/config/siteConfig";
 import { SectionHeader, FadeInUp } from "./MotionPrimitives";
 
@@ -112,6 +122,44 @@ export function ContactSection() {
                 <span>Open Washim Location in Google Maps</span>
                 <ExternalLink className="h-3.5 w-3.5" />
               </a>
+
+              <div className="pt-2 flex items-center justify-between gap-3">
+                <span className="text-xs font-semibold uppercase tracking-wider text-[#777B84]">
+                  Follow Us
+                </span>
+                <div className="flex items-center gap-2.5">
+                  <a
+                    href={siteConfig.socials[0].href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram (@osa_washim)"
+                    title="Instagram (@osa_washim)"
+                    className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#161719] border border-[#303136] text-[#A5A7AE] hover:text-white hover:border-[#FF7043] transition-colors"
+                  >
+                    <Instagram className="h-4 w-4" />
+                  </a>
+                  <a
+                    href={siteConfig.socials[1].href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="YouTube (@octopusscienceacademywashi5408)"
+                    title="YouTube (@octopusscienceacademywashi5408)"
+                    className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#161719] border border-[#303136] text-[#A5A7AE] hover:text-white hover:border-[#FF7043] transition-colors"
+                  >
+                    <Youtube className="h-4 w-4" />
+                  </a>
+                  <a
+                    href={siteConfig.socials[2].href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook (Octopus Science Academy Washim)"
+                    title="Facebook (Octopus Science Academy Washim)"
+                    className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#161719] border border-[#303136] text-[#A5A7AE] hover:text-white hover:border-[#FF7043] transition-colors"
+                  >
+                    <Facebook className="h-4 w-4" />
+                  </a>
+                </div>
+              </div>
             </div>
           </FadeInUp>
 

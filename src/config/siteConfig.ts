@@ -31,9 +31,21 @@ export const siteConfig = {
   },
 
   socials: [
-    { label: "Instagram", href: "#contact", handle: "@octopusscienceacademy (Placeholder)" },
-    { label: "YouTube", href: "#contact", handle: "Octopus Science Academy (Placeholder)" },
-    { label: "Facebook", href: "#contact", handle: "Octopus Science Academy (Placeholder)" },
+    {
+      label: "Instagram",
+      href: "https://www.instagram.com/osa_washim/",
+      handle: "@osa_washim",
+    },
+    {
+      label: "YouTube",
+      href: "https://www.youtube.com/@octopusscienceacademywashi5408",
+      handle: "@octopusscienceacademywashi5408",
+    },
+    {
+      label: "Facebook",
+      href: "https://www.facebook.com/profile.php?id=100046795916670",
+      handle: "Octopus Science Academy Washim",
+    },
   ],
 
   navLinks: [

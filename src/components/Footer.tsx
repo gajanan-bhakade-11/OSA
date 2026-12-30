@@ -20,21 +20,30 @@ export function Footer() {
             <div className="flex items-center gap-3">
               <a
                 href={siteConfig.socials[0].href}
-                aria-label="Instagram"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram (@osa_washim)"
+                title="Instagram (@osa_washim)"
                 className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#222222] border border-[#303136] text-[#A5A7AE] hover:text-white hover:border-[#FF7043] transition-colors"
               >
                 <Instagram className="h-4 w-4" />
               </a>
               <a
                 href={siteConfig.socials[1].href}
-                aria-label="YouTube"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="YouTube (@octopusscienceacademywashi5408)"
+                title="YouTube (@octopusscienceacademywashi5408)"
                 className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#222222] border border-[#303136] text-[#A5A7AE] hover:text-white hover:border-[#FF7043] transition-colors"
               >
                 <Youtube className="h-4 w-4" />
               </a>
               <a
                 href={siteConfig.socials[2].href}
-                aria-label="Facebook"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook (Octopus Science Academy Washim)"
+                title="Facebook (Octopus Science Academy Washim)"
                 className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#222222] border border-[#303136] text-[#A5A7AE] hover:text-white hover:border-[#FF7043] transition-colors"
               >
                 <Facebook className="h-4 w-4" />
@@ -44,6 +53,7 @@ export function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="WhatsApp"
+                title="Chat on WhatsApp"
                 className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#222222] border border-[#303136] text-[#FF7043] hover:bg-[#292929] hover:border-[#FF7043] transition-colors"
               >
                 <MessageCircle className="h-4 w-4" />

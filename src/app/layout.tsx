@@ -89,6 +89,7 @@ export default function RootLayout({
       addressCountry: "IN",
     },
     areaServed: "Washim, Maharashtra",
+    sameAs: siteConfig.socials.map((s) => s.href),
   };
 
   return (
