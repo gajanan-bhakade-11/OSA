@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #101114;
+  --bg-secondary: #161719;
+  --bg-card: #222222;
+  --bg-card-elevated: #292929;
+  --accent-orange: #ff7043;
+  --accent-orange-hover: #ff5722;
+  --text-primary: #ffffff;
+  --text-secondary: #a5a7ae;
+  --text-muted: #777b84;
+  --border-color: #303136;
+}
+
+@theme inline {
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-space-grotesk), system-ui, -apple-system, sans-serif;
+  --color-charcoal: #101114;
+  --color-charcoal-secondary: #161719;
+  --color-card: #222222;
+  --color-card-elevated: #292929;
+  --color-orange-accent: #ff7043;
+  --color-orange-hover: #ff5722;
+  --color-secondary-text: #a5a7ae;
+  --color-muted-text: #777b84;
+  --color-border-subtle: #303136;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #101114;
+  color: #ffffff;
+}
+
+body {
+  background-color: #101114;
+  color: #ffffff;
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-space-grotesk), system-ui, -apple-system, sans-serif;
+}
+
+/* Sophisticated subtle scientific dot pattern */
+.scientific-dots {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.065) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Smooth charcoal-to-slate section transitions */
+.section-transition-dark {
+  background: linear-gradient(180deg, #101114 0%, #161719 50%, #101114 100%);
+}
+
+.section-surface-secondary {
+  background: linear-gradient(180deg, #131417 0%, #161719 100%);
+}
+
+/* Refined orange-cream headline highlight */
+.gradient-text-orange {
+  background: linear-gradient(125deg, #ffffff 0%, #ffb094 42%, #ff7043 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Sophisticated dark card surface with crisp border and hover elevation */
+.osa-card {
+  position: relative;
+  background-color: #222222;
+  border: 1px solid #303136;
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.osa-card:hover {
+  background-color: #292929;
+  border-color: rgba(255, 112, 67, 0.4);
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.45);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #101114;
+}
+::-webkit-scrollbar-thumb {
+  background: #303136;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ff7043;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
