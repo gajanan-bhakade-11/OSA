@@ -5,6 +5,7 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { ArrowRight, MessageSquare, CheckCircle2, Atom, Sparkles, Compass } from "lucide-react";
 import { ScientificBackdrop } from "./MotionPrimitives";
+import { HeroAtomicBackground } from "./hero/HeroAtomicBackground";
 
 const trustIndicators = [
   "MHT-CET Preparation",
@@ -19,7 +20,10 @@ export function HeroSection() {
       className="relative min-h-[100dvh] flex items-center overflow-hidden bg-gradient-to-b from-[#101114] via-[#101114] to-[#161719] pt-24 pb-14 sm:pt-32 sm:pb-24"
     >
       {/* Minimal scientific dots & subtle molecular geometry */}
-      <ScientificBackdrop variant="default" />
+      <ScientificBackdrop variant="subtle" />
+
+      {/* Interactive 3D Atomic Orbital Visualization */}
+      <HeroAtomicBackground />
 
       {/* Extremely subtle ambient orange radial glows for depth */}
       <div

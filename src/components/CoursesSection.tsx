@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowRight, Check, X, BookOpen, Clock, Users } from "lucide-react";
 import { coursesData, CourseItem } from "@/data/academyData";
@@ -59,6 +59,15 @@ function CourseIllustration({ id }: { id: CourseItem["id"] }) {
 
 export function CoursesSection({ onSelectCourseForEnquiry }: CoursesSectionProps) {
   const [activeCourse, setActiveCourse] = useState<CourseItem | null>(null);
+
+  useEffect(() => {
+    if (!activeCourse) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setActiveCourse(null);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [activeCourse]);
 
   const handleEnquireFromModal = (courseId: CourseItem["id"]) => {
     setActiveCourse(null);
